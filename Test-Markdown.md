@@ -12,3 +12,8 @@ Lista anidada:
 - Item 1
   - Item 1.1
     - Item 1.1.1
+
+Listas de tareas:
+- [x] Estudiar
+- [x] Realizar los ejercicios
+- [ ] Aprobar la asignatura
